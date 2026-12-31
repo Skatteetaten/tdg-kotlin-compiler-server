@@ -3,7 +3,7 @@ repositories {
   mavenCentral()
 
   maven("https://packages.jetbrains.team/maven/p/ij/intellij-dependencies/")
-  maven("https://maven.pkg.jetbrains.space/kotlin/p/kotlin/kotlin-ide/")
+  maven("https://packages.jetbrains.team/maven/p/kt/kotlin-ide/")
 }
 
 plugins {
