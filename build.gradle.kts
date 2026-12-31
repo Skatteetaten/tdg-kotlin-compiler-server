@@ -9,7 +9,7 @@ repositories {
     mavenCentral()
 
     maven("https://packages.jetbrains.team/maven/p/ij/intellij-dependencies/")
-    maven("https://maven.pkg.jetbrains.space/kotlin/p/kotlin/kotlin-ide/")
+    maven("https://packages.jetbrains.team/maven/p/kt/kotlin-ide/")
 }
 
 val tdssVersjon = properties["tdssVersjon"] as String
@@ -70,7 +70,7 @@ dependencies {
     implementation(project(":executors", configuration = "default"))
     implementation(project(":common", configuration = "default"))
 
-    testImplementation(libs.kotlin.test)
+    testImplementation(kotlin("test-junit5"))
     testImplementation("org.springframework.boot:spring-boot-starter-test") {
         exclude(group = "org.junit.vintage", module = "junit-vintage-engine")
     }
